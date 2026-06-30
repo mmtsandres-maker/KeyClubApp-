@@ -1,0 +1,43 @@
+name: key_club_app
+description: "Key Club International volunteer hours & service project tracker."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management
+  provider: ^6.1.2
+
+  # Local persistence
+  shared_preferences: ^2.3.2
+
+  # Location tracking / distance calculation
+  geolocator: ^13.0.1
+  permission_handler: ^11.3.1
+
+  # Map pin picker (Google Maps API)
+  google_maps_flutter: ^2.9.0
+
+  # Push / local notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+
+  # Date & time formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
