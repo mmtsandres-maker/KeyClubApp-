@@ -4,7 +4,8 @@
       "Bash(flutter pub *)",
       "Bash(flutter analyze *)",
       "Bash(flutter test *)",
-      "Bash(flutter build *)"
+      "Bash(flutter build *)",
+      "PowerShell($p = \"HKLM:\\\\SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\AppModelUnlock\"; if \\(Test-Path $p\\) { \\(Get-ItemProperty $p\\).AllowDevelopmentWithoutDevLicense } else { \"key-missing\" })"
     ]
   }
 }
