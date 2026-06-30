@@ -1,0 +1,11 @@
+workflows:
+  ios-unsigned:
+    name: iOS Unsigned
+    environment:
+      flutter: stable
+      xcode: latest
+    scripts:
+      - flutter pub get
+      - flutter build ipa --release --no-codesign
+    artifacts:
+      - build/ios/ipa/*.ipa
