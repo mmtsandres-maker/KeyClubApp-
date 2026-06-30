@@ -1,15 +1,16 @@
 workflows:
   ios-unsigned:
     name: Build unsigned iOS IPA
+
     environment:
       flutter: stable
 
     scripts:
-     - flutter pub get
-     - flutter build ios --release --no-codesign
-     - mkdir Payload
-     - cp -R build/ios/iphoneos/Runner.app Payload/
-     - zip -r app.ipa Payload
+      - flutter pub get
+      - flutter build ios --release --no-codesign
+      - mkdir Payload
+      - cp -R build/ios/iphoneos/Runner.app Payload/
+      - zip -r app.ipa Payload
 
-artifacts:
-  - app.ipa
+    artifacts:
+      - app.ipa
